@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>My first game</title>
+   <style>
+    /*game Area*/
+    #game{
+        width:600px;
+        height:400px;
+        margin:auto;
+        position:relative;
+        overflow:hidden;
+        background:lightblue;
+        border:5px solid white;
+    }
+    .background{
+        position:absolute;
+        width:100px;
+        height:100px;
+        background:linear-gradient(lightblue,lightgreen);
+        z-index:1;
+    }
+    /*Ball*/
+    #ball{
+        position:absolute;
+        width:40px;
+        height:40px;
+        background:red;
+        border-radius:50%;
+        top:20px;
+        left:280px;
+        z-index:5;
+    }
+    /*Player*/
+    #player{
+        position:absolute;
+        width:100px;
+        height:25px;
+        background:blue;
+        bottom:20px;
+        left:250px;
+        z-index:10;
+
+    }
+    h1{
+        margin:15px;
+    }
+    /*Score*/
+    #score{
+        position:absolute;
+        top:10px;
+        left:10px;
+        font-size:20px;
+        font-weight:bold;
+        z-index:20;
+    }
+   </style>
+   </head>
+   <body>
+    <h1 >z-1 index catch game</h1>
+    <div id="game">
+        <div class="background"></div>
+        <div id="score">
+            score:0
+        </div>
+        <div id="ball"></div>
+        <div id="player"></div>
+    </div>
+    <sript>   
+    </sript>
+   </body>
+</html>

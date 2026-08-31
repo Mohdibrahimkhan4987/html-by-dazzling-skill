@@ -1,0 +1,23 @@
+<!Doctype html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width,
+initial-scale=1.0">
+</head>
+<body>
+
+
+<h2>show different Image Depending on Browser width</h2> 
+<p>resize the browser width and the imagw will change at 600px and 1500px.</p>
+</p>
+
+<picture>
+   <source srcset="img_smallflower.jpg" media="(max-width:600px)">
+   <source srcset="img_flower.jpg" media="(max-width: 1000px)">
+   <source srcset="flowers.jpg" >
+   <img src="img_flowers.jpg" alt="Flowers" style="width:auto;">
+</picture>
+</body>
+</html>
+   
+  
